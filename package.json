@@ -1,4 +1,3 @@
-
 {
   "name": "agrilink",
   "version": "1.0.0",
@@ -9,8 +8,11 @@
     "packages/*"
   ],
   "scripts": {
+    "build": "npm run build -w @agrilink/shared && npm run build -w @agrilink/api -w @agrilink/web",
     "test": "npm run test --workspaces --if-present",
-    "build": "npm run build --workspaces --if-present",
     "lint": "npm run lint --workspaces --if-present"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
   }
 }

@@ -1,13 +1,7 @@
 {
-  "name": "web",
+  "name": "@agrilink/web",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs"
+  "private": true,
+  "scripts": { "build": "tsc -p ." },
+  "dependencies": { "@agrilink/shared": "*" }
 }
