@@ -1,6 +1,8 @@
 import { Controller, Get, UseGuards } from '@nestjs/common';
+import { ApiBearerAuth } from '@nestjs/swagger';
 import { AuthGuard, AuthUser, CurrentUser, Roles } from './guards';
 
+@ApiBearerAuth()
 @Controller()
 @UseGuards(AuthGuard)
 export class MeController {
