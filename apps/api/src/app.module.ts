@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import { AuthModule } from './auth/auth.module';
 import { HealthController } from './health.controller';
 import { PrismaModule } from './prisma';
+import { SellersController } from './sellers/sellers.controller';
 
 @Module({
   imports: [
@@ -14,6 +15,6 @@ import { PrismaModule } from './prisma';
     PrismaModule,
     AuthModule,
   ],
-  controllers: [HealthController],
+  controllers: [HealthController, SellersController],
 })
 export class AppModule {}
