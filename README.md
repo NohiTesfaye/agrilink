@@ -16,7 +16,7 @@ AgriLink is a full-stack marketplace connecting Ethiopian farmers, agricultural 
 |---|---|
 | Web | React, TypeScript, Vite, Tailwind, TanStack Query |
 | API | NestJS (modular monolith), Prisma |
-| Data | PostgreSQL, Redis + BullMQ, MinIO |
+| Data | PostgreSQL, Redis + BullMQ, RustFS |
 | Quality | Jest, Supertest, Playwright, GitHub Actions |
 
 ## Rules we don't break
