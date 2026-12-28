@@ -1,0 +1,11 @@
+{
+  "name": "@agrilink/api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p ."
+  },
+  "dependencies": {
+    "@agrilink/shared": "*"
+  }
+}
