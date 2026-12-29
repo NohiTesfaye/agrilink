@@ -73,3 +73,14 @@ model RefreshToken {
 
   @@index([userId])
 }
+
+model Category {
+  id       String     @id @default(uuid()) @db.Uuid
+  name     String
+  slug     String     @unique
+  parentId String?    @db.Uuid
+  parent   Category?  @relation("Tree", fields: [parentId], references: [id])
+  children Category[] @relation("Tree")
+
+  @@index([parentId])
+}
